@@ -13,3 +13,13 @@ Optional Input Variables
 
 Output Variables
 - `$AC_AWS_UPLOAD_URL`: Amazon S3 upload url (s3://your-bucket-name/timestamp)
+
+## Running tests
+
+Requires [RSpec](https://rspec.info) gem and Ruby standard library (Coverage, Open3). No Gemfile or Bundler needed.
+
+```bash
+ruby test/test_main.rb
+```
+
+A coverage report is printed at the end of each run.
